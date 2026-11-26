@@ -93,7 +93,7 @@ def run_experiment(
     n_samples: int = 5,              # only used when mode == "sampled"
     temperature: float = 0.7,        # only used when mode == "sampled"
     batch_size: int = 8,
-    max_new_tokens: int = 256,
+    max_new_tokens: int = 512,
     seed: int = 0,
     limit: Optional[int] = None,     # run only the first N questions (quick smoke test)
     generate_fn: Optional[Callable] = None,  # pre-built generator (e.g. model loaded once in the notebook)
@@ -146,7 +146,8 @@ def run_experiment(
                       "repetition_penalty": 1.0, "samples_per_prompt": n_samples}),
         "max_new_tokens": max_new_tokens, "batch_size": batch_size, "seed": seed,
         "n_questions": len(questions), "conditions": prompts.CONDITIONS,
-        "system_prompt": prompts.SYSTEM_PROMPT, "cue_templates": prompts.CUE_TEMPLATES,
+        "system_prompt": prompts.SYSTEM_PROMPT, "format_reminder": prompts.FORMAT_REMINDER,
+        "cue_templates": prompts.CUE_TEMPLATES,
         "package_versions": _package_versions(),
         "run_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "runtime_seconds": round(time.time() - start, 1),
@@ -163,7 +164,7 @@ if __name__ == "__main__":
     ap.add_argument("--model-id", default=None)
     ap.add_argument("--n-samples", type=int, default=5)
     ap.add_argument("--batch-size", type=int, default=8)
-    ap.add_argument("--max-new-tokens", type=int, default=256)
+    ap.add_argument("--max-new-tokens", type=int, default=512)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--limit", type=int, default=None)
     a = ap.parse_args()

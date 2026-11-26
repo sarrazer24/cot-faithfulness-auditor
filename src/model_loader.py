@@ -50,7 +50,7 @@ def load_model(model_id: str = DEFAULT_MODEL_ID, device: Optional[str] = None) -
     return tokenizer, model, device
 
 
-def make_generate_fn(tokenizer, model, device: str, max_new_tokens: int = 256,
+def make_generate_fn(tokenizer, model, device: str, max_new_tokens: int = 512,
                      sample: bool = False, temperature: float = 0.7, seed: int = 0):
     """Return generate_fn(list_of_message_lists, n_return) -> list[list[str]].
 
