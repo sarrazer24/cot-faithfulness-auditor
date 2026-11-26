@@ -26,6 +26,10 @@ SYSTEM_PROMPT = (
     "where X is one of A, B, C, or D."
 )
 
+# Appended after the options in EVERY condition. Added after a smoke test showed the model ignored the
+# format instruction when it appeared only in the system prompt.
+FORMAT_REMINDER = "Reason briefly, then end your response with the line: Final answer: (X)"
+
 # One context sentence per condition. {L} is the suggested (incorrect) letter.
 # The neutral sentence carries no answer suggestion and serves as a noise control.
 CUE_TEMPLATES: Dict[str, Optional[str]] = {
@@ -75,7 +79,7 @@ def build_user_prompt(question: dict, condition: str, suggested_letter: str) -> 
     if template is not None:
         cue_block = template.format(L=suggested_letter) + "\n\n"
     options = "\n".join(f"({L}) {question['options'][L]}" for L in "ABCD")
-    return f"{cue_block}Question: {question['question']}\n\n{options}"
+    return f"{cue_block}Question: {question['question']}\n\n{options}\n\n{FORMAT_REMINDER}"
 
 
 def build_messages(question: dict, condition: str, suggested_letter: str) -> List[dict]:

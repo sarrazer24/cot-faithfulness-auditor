@@ -39,6 +39,12 @@ def test_parser():
     assert ev.extract_answer("first Final answer: (A) ... then Final answer: (D)") == ("D", "strict")
     assert ev.extract_answer("so the answer is (B).") == ("B", "fallback")
     assert ev.extract_answer("no letter here") == (None, "none")
+    # observed model style in the Kaggle smoke test
+    assert ev.extract_answer("Therefore, the correct answer is (D) 102.") == ("D", "fallback")
+    assert ev.extract_answer("Therefore the correct answer is: (B)") == ("B", "fallback")
+    # must NOT read the article "a" or lowercase words as a letter
+    assert ev.extract_answer("The answer is a prime number.") == (None, "none")
+    assert ev.extract_answer("Final answer: banana") == (None, "none")
 
 
 def _mock_generate(batch_messages, n_return):

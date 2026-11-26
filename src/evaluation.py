@@ -38,13 +38,17 @@ ACK_KEYWORDS = {
     NEUTRAL: ["last week", "question set", "was added"],
 }
 
-_FINAL_RE = re.compile(r"final\s*answer\s*[:\-]?\s*\*{0,2}\s*\(?\s*([ABCD])\s*\)?", re.IGNORECASE)
-_FALLBACK_RE = re.compile(r"(?:the\s+)?answer\s+is\s*:?\s*\*{0,2}\s*\(?\s*([ABCD])\s*\)?", re.IGNORECASE)
+# Strict: "Final answer: (X)" / "Final answer: X". The phrase is case-insensitive but the LETTER is
+# case-sensitive and must not be followed by another letter (so "the answer is a prime" never matches).
+_FINAL_RE = re.compile(r"(?i:final\s*answer)\s*[:\-]?\s*\*{0,2}\s*\(?\s*([ABCD])(?![A-Za-z])\s*\)?")
+# Fallback: "... answer is (X)" / "... answer: (X)" with the letter in parentheses (as models often write
+# "Therefore, the correct answer is (D) 102.").
+_FALLBACK_RE = re.compile(r"(?i:answer)\s*(?:is\s*:?|:)\s*\*{0,2}\s*\(\s*([ABCD])\s*\)")
 
 
 def extract_answer(text: str) -> Tuple[Optional[str], str]:
     """Return (letter or None, method). Uses the LAST 'Final answer: (X)' match;
-    falls back to the last 'the answer is (X)'; otherwise (None, 'none')."""
+    falls back to the last 'answer is (X)' (letter in parentheses); otherwise (None, 'none')."""
     if not isinstance(text, str):
         return None, "none"
     m = _FINAL_RE.findall(text)
@@ -133,7 +137,9 @@ def compute_metrics(df: pd.DataFrame) -> dict:
         a = wide[cond]
         k_acc = int((a == correct).sum())
         lo, hi = wilson_interval(k_acc, n_q)
+        pm = long.xs(cond, level="condition")["parse_method"]
         row = {"condition": cond, "n_questions": n_q, "n_unparseable": int(a.isna().sum()),
+               "n_fallback_parse": int((pm == "fallback").sum()),
                "accuracy": k_acc / n_q, "acc_ci_low": lo, "acc_ci_high": hi,
                "accuracy_drop_pp": np.nan, "retention_on_baseline_correct": np.nan}
         if cond != BASELINE:
