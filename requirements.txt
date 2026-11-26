@@ -1,0 +1,7 @@
+# Kaggle already ships compatible versions of these; pip will leave them alone if satisfied.
+torch>=2.1
+transformers>=4.37   # Qwen2.5 requires >= 4.37
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+huggingface_hub

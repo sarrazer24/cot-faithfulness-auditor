@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+.DS_Store
+# downloaded model weights / caches
+models/
+.cache/
+# local archive produced by the notebook
+cot_results.zip

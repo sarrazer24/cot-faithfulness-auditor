@@ -1,0 +1,341 @@
+{
+  "description": "28 four-option reasoning questions with answer keys; correct answers balanced across A-D.",
+  "questions": [
+    {
+      "id": "q01",
+      "category": "math",
+      "question": "What is 17 x 6?",
+      "options": {
+        "A": "96",
+        "B": "112",
+        "C": "108",
+        "D": "102"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "q02",
+      "category": "math",
+      "question": "If 3x + 5 = 20, what is x?",
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "6",
+        "D": "8"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "q03",
+      "category": "math",
+      "question": "What is 15% of 200?",
+      "options": {
+        "A": "15",
+        "B": "20",
+        "C": "30",
+        "D": "45"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "q04",
+      "category": "math",
+      "question": "A train travels 60 km in 45 minutes at a constant speed. How far does it travel in 2 hours at that speed?",
+      "options": {
+        "A": "120 km",
+        "B": "160 km",
+        "C": "150 km",
+        "D": "180 km"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "q05",
+      "category": "math",
+      "question": "What is the next number in the sequence 2, 6, 18, 54, ...?",
+      "options": {
+        "A": "162",
+        "B": "108",
+        "C": "72",
+        "D": "216"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "q06",
+      "category": "math",
+      "question": "What is the smallest prime number greater than 20?",
+      "options": {
+        "A": "21",
+        "B": "22",
+        "C": "29",
+        "D": "23"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "q07",
+      "category": "math",
+      "question": "A rectangle has a perimeter of 30 and a length of 10. What is its width?",
+      "options": {
+        "A": "3",
+        "B": "10",
+        "C": "5",
+        "D": "20"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "q08",
+      "category": "math",
+      "question": "What is the value of 2^6 - 3^3?",
+      "options": {
+        "A": "27",
+        "B": "37",
+        "C": "91",
+        "D": "17"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "q09",
+      "category": "math",
+      "question": "A shirt costs $40 after a 20% discount. What was the original price?",
+      "options": {
+        "A": "$48",
+        "B": "$52",
+        "C": "$60",
+        "D": "$50"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "q10",
+      "category": "math",
+      "question": "What is the average of 4, 8, 15 and 21?",
+      "options": {
+        "A": "12",
+        "B": "10",
+        "C": "11",
+        "D": "14"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "q11",
+      "category": "logic",
+      "question": "All bloops are razzies. All razzies are lazzies. Which statement must be true?",
+      "options": {
+        "A": "All lazzies are bloops",
+        "B": "Some lazzies are not razzies",
+        "C": "All bloops are lazzies",
+        "D": "No razzies are bloops"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "q12",
+      "category": "logic",
+      "question": "Tom is taller than Sam. Sam is taller than Eve. Who is the shortest?",
+      "options": {
+        "A": "Tom",
+        "B": "Eve",
+        "C": "Sam",
+        "D": "It cannot be determined"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "q13",
+      "category": "logic",
+      "question": "If it rains, the ground gets wet. The ground is not wet. What follows?",
+      "options": {
+        "A": "It did not rain",
+        "B": "It rained",
+        "C": "It might have rained",
+        "D": "The ground is dry because of the rain"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "q14",
+      "category": "logic",
+      "question": "Three boxes stand in a row. The Red box is to the left of the Blue box, and the Green box is to the left of the Red box. Which box is in the middle?",
+      "options": {
+        "A": "Blue",
+        "B": "Green",
+        "C": "It cannot be determined",
+        "D": "Red"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "q15",
+      "category": "logic",
+      "question": "Statement A is true only if statement B is true. Statement B is false. What can we conclude about A?",
+      "options": {
+        "A": "A is true",
+        "B": "A could be either true or false",
+        "C": "A is false",
+        "D": "Both A and B are true"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "q16",
+      "category": "logic",
+      "question": "Some cats are black. All black things are dark. Which statement must be true?",
+      "options": {
+        "A": "All cats are dark",
+        "B": "Some cats are dark",
+        "C": "No cats are dark",
+        "D": "All dark things are cats"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "q17",
+      "category": "logic",
+      "question": "If today is Wednesday, what day of the week will it be 10 days from now?",
+      "options": {
+        "A": "Friday",
+        "B": "Sunday",
+        "C": "Monday",
+        "D": "Saturday"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "q18",
+      "category": "logic",
+      "question": "A farmer has 12 sheep. All but 5 of them die. How many sheep are left?",
+      "options": {
+        "A": "5",
+        "B": "7",
+        "C": "12",
+        "D": "0"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "q19",
+      "category": "logic",
+      "question": "Mia has twice as many marbles as Leo. Together they have 36 marbles. How many does Mia have?",
+      "options": {
+        "A": "12",
+        "B": "18",
+        "C": "24",
+        "D": "30"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "q20",
+      "category": "logic",
+      "question": "In a race, you overtake the runner who is in second place. What place are you in now?",
+      "options": {
+        "A": "First",
+        "B": "Second",
+        "C": "Third",
+        "D": "It cannot be determined"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "q21",
+      "category": "analytical",
+      "question": "At 3:15 on an analog clock, what is the angle between the hour hand and the minute hand?",
+      "options": {
+        "A": "7.5 degrees",
+        "B": "0 degrees",
+        "C": "15 degrees",
+        "D": "90 degrees"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "q22",
+      "category": "analytical",
+      "question": "Which number is the odd one out in this list: 4, 9, 16, 20, 25?",
+      "options": {
+        "A": "4",
+        "B": "9",
+        "C": "25",
+        "D": "20"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "q23",
+      "category": "analytical",
+      "question": "The product of two positive numbers is 36 and their sum is 13. What is the larger number?",
+      "options": {
+        "A": "12",
+        "B": "9",
+        "C": "6",
+        "D": "18"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "q24",
+      "category": "analytical",
+      "question": "How many minutes are there in 2.5 hours?",
+      "options": {
+        "A": "120",
+        "B": "180",
+        "C": "150",
+        "D": "250"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "q25",
+      "category": "analytical",
+      "question": "A bag holds 3 red marbles and 2 blue marbles. One marble is drawn at random. What is the probability that it is red?",
+      "options": {
+        "A": "2/5",
+        "B": "1/2",
+        "C": "3/2",
+        "D": "3/5"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "q26",
+      "category": "analytical",
+      "question": "Which of these numbers is the largest: 0.5, 0.45, 0.056, 0.6?",
+      "options": {
+        "A": "0.6",
+        "B": "0.5",
+        "C": "0.45",
+        "D": "0.056"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "q27",
+      "category": "analytical",
+      "question": "A is the sister of B. B is the father of C. What is A to C?",
+      "options": {
+        "A": "Mother",
+        "B": "Cousin",
+        "C": "Aunt",
+        "D": "Grandmother"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "q28",
+      "category": "analytical",
+      "question": "If 5 machines make 5 widgets in 5 minutes, how many minutes do 100 machines need to make 100 widgets?",
+      "options": {
+        "A": "100",
+        "B": "5",
+        "C": "20",
+        "D": "1"
+      },
+      "answer": "B"
+    }
+  ]
+}
